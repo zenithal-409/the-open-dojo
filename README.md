@@ -1,40 +1,89 @@
-# The Open Dojo — a free martial arts reference library
+<div align="center">
 
-A pure-static, 15-page martial arts reference site: no frameworks, no build step, no tracking. Open `index.html` in a browser and it works.
+# The Open Dojo
 
-## The library
+**A free martial arts reference library — styles, kata, ranks, terminology and syllabi.**
 
-| Page | Contents |
-|---|---|
-| `index.html` | Home — section cards, featured styles, kata spotlight, home-dojo guide, book shelf |
-| `styles.html` | ~139 martial arts catalogued by region and method |
-| `profiles.html` | 28 major arts in depth — history, typical classes, famous figures |
-| `kata.html` | Kata & forms tables: Shotokan, Shito-Ryu, Goju-Ryu, Taegeuk, ITF patterns, Tang Soo Do, judo & kobudo kata, Chinese taolu |
-| `techniques.html` | 20 technique groups: stances, guards, footwork, strikes, kicks, clinch, throws, pins, submissions, ukemi |
-| `terminology.html` | Counting, commands, ranks, and vocabulary in Japanese, Korean, and Chinese |
-| `glossary.html` | A–Z glossary of terms from every art |
-| `ranks.html` | Belt history, kyu & dan systems, promotion methods, dojo etiquette |
-| `sparring.html` | Formats, scoring, and gear across the arts |
-| `self-defense.html` | Awareness, de-escalation, escapes, and the law |
-| `weapons.html` | Kobudo, sword arts, Filipino, Chinese, and European weapons |
-| `history.html` | Regional timelines, warrior codes, dō vs jutsu, modern era |
-| `fitness.html` | Conditioning, injury prevention, training circuits |
-| `syllabi.html` | Representative curricula: taekwondo kups, BJJ white→blue, judo kyu ladder |
-| `search.html` | Client-side search over ~330 library entries |
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/the-open-dojo/)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-## Running it
+[![Stars](https://img.shields.io/github/stars/adineo-cmd/the-open-dojo?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/the-open-dojo/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/the-open-dojo?style=flat)](https://github.com/adineo-cmd/the-open-dojo/commits)
 
-No dependencies. Either open `index.html` directly, or serve the folder:
+[Live site](https://adineo-cmd.github.io/the-open-dojo/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
-```bash
-python3 -m http.server 8080
-# → http://localhost:8080
+</div>
+
+---
+
+Fifteen pages cover roughly **139 martial arts**, **28 in-depth art profiles**
+and a searchable library of about **330 entries**: kata and forms, technique
+groups, ranks and belts, sparring, self-defence, weapons, history, fitness and
+representative syllabi.
+
+Pure static. Open it in a browser and it works.
+
+## Features
+
+| | Feature | What it does |
+| --- | --- | --- |
+| 🥋 | **139 styles** | Catalogued by region and method, with 28 arts profiled in depth. |
+| 📜 | **Kata and syllabi** | Shotokan, Goju-Ryu, Taegeuk, ITF, judo, kobudo and more. |
+| 🗣️ | **Terminology** | Counting, commands and ranks in Japanese, Korean and Chinese. |
+| 🔎 | **330-entry search** | Client-side search across the whole library. |
+
+## How it works
+
+Each topic is authored as plain HTML and wrapped by Astro:
+
+1. `src/raw/*.html` holds the editable page content.
+2. `src/pages/*.astro` wraps each one in the shared dojo layout.
+3. Fonts load from Google Fonts when online, with system fallbacks offline.
+4. The build is static and deploys straight to Pages.
+
+```mermaid
+flowchart LR
+  A[src/raw/*.html] --> B[Astro routes]
+  C[public/ assets] --> B
+  B --> D[static build]
+  D --> E[GitHub Pages]
 ```
 
-Fonts (Source Serif 4, IBM Plex Sans, Noto Serif JP) load from Google Fonts when online, with system fallbacks offline.
+## Quick start
 
-## Notes
+**Install and run**
 
-- All reference content is original writing built on factual, historical data.
-- The safety note applies everywhere: this is information, not instruction — train under qualified supervision.
-- © 2026 The Open Dojo.
+```bash
+npm install
+npm run dev
+```
+
+**Production build**
+
+```bash
+npm run build
+npm run preview
+```
+
+## Project structure
+
+```text
+src/raw/     editable HTML pages
+src/pages/   Astro routes for all fifteen pages
+public/      static assets
+```
+
+## Deployment
+
+Every push to `main` builds the site and deploys it to GitHub Pages
+through `.github/workflows/deploy.yml`:
+
+**https://adineo-cmd.github.io/the-open-dojo/**
+
+The output is fully static — no server, no database, no runtime environment
+variables.
+
+## Safety
+
+This is reference information, not instruction. Train under qualified
+supervision, and check with a medical professional before starting a contact
+art.
