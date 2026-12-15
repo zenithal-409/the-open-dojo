@@ -4,12 +4,12 @@
 
 **A free martial arts reference library — styles, kata, ranks, terminology and syllabi.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/the-open-dojo/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/the-open-dojo/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/the-open-dojo?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/the-open-dojo/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/the-open-dojo?style=flat)](https://github.com/adineo-cmd/the-open-dojo/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/the-open-dojo?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/the-open-dojo/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/the-open-dojo?style=flat)](https://github.com/zenithal-409/the-open-dojo/commits)
 
-[Live site](https://adineo-cmd.github.io/the-open-dojo/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/the-open-dojo/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -77,7 +77,7 @@ public/      static assets
 Every push to `main` builds the site and deploys it to GitHub Pages
 through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd.github.io/the-open-dojo/**
+**https://zenithal-409.github.io/the-open-dojo/**
 
 The output is fully static — no server, no database, no runtime environment
 variables.
