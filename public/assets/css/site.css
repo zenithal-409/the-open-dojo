@@ -4,31 +4,31 @@
    ============================================================ */
 
 :root {
-  --paper: #f6f7f4;        /* cool porcelain background */
+  --paper: #f7f7f7;        /* cool porcelain background */
   --surface: #ffffff;
-  --ink: #1b1f1e;          /* sumi ink */
-  --ink-soft: #4a5250;
-  --ink-faint: #7a827f;
-  --line: #e1e5de;
-  --line-strong: #c9cec6;
+  --ink: #1e1e1e;          /* sumi ink */
+  --ink-soft: #505050;
+  --ink-faint: #808080;
+  --line: #e4e4e4;
+  --line-strong: #cccccc;
 
-  --accent: #2f5da8;       /* indigo — interactive */
-  --accent-deep: #24497f;
-  --accent-wash: #eef2f9;
-  --seal: #b23a2e;         /* vermilion seal — tiny doses only */
-  --seal-wash: #f8eeec;
+  --accent: #5e5e5e;       /* indigo — interactive */
+  --accent-deep: #494949;
+  --accent-wash: #f2f2f2;
+  --seal: #646464;         /* vermilion seal — tiny doses only */
+  --seal-wash: #f0f0f0;
 
-  --belt-white: #f2f2ec;
-  --belt-yellow: #e8c93e;
-  --belt-orange: #e08a2e;
-  --belt-green: #5d9c59;
-  --belt-blue: #3e6fb0;
-  --belt-red: #b23a2e;
-  --belt-black: #1b1f1e;
+  --belt-white: #f2f2f2;
+  --belt-yellow: #cacaca;
+  --belt-orange: #9e9e9e;
+  --belt-green: #8d8d8d;
+  --belt-blue: #6e6e6e;
+  --belt-red: #646464;
+  --belt-black: #1e1e1e;
 
   --radius: 10px;
   --radius-sm: 6px;
-  --shadow: 0 1px 2px rgba(27, 31, 30, 0.05), 0 4px 14px rgba(27, 31, 30, 0.06);
+  --shadow: 0 1px 2px rgba(30, 30, 30, 0.05), 0 4px 14px rgba(30, 30, 30, 0.06);
 
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
@@ -109,7 +109,7 @@ img {
   left: -999px;
   top: 0;
   background: var(--ink);
-  color: #fff;
+  color: #ffffff;
   padding: 8px 14px;
   z-index: 100;
   font-family: var(--sans);
@@ -186,7 +186,7 @@ img {
   width: 40px;
   height: 40px;
   background: var(--seal);
-  color: #fff;
+  color: #ffffff;
   font-family: var(--jp);
   font-size: 24px;
   font-weight: 600;
@@ -250,7 +250,7 @@ img {
 
 .site-nav a:hover {
   color: var(--ink);
-  background: rgba(27, 31, 30, 0.05);
+  background: rgba(30, 30, 30, 0.05);
   text-decoration: none;
 }
 
@@ -388,7 +388,7 @@ img {
   font-family: var(--sans);
   font-size: 15px;
   font-weight: 600;
-  color: #fff;
+  color: #ffffff;
   background: var(--ink);
   border: 0;
   border-radius: var(--radius);
@@ -397,7 +397,7 @@ img {
 }
 
 .hero-search button:hover {
-  background: #000;
+  background: #000000;
 }
 
 /* the big kanji panel */
@@ -637,10 +637,10 @@ img {
   line-height: 1.4;
 }
 
-.chip-striking { background: var(--seal-wash); border-color: #e5cdc8; color: var(--seal); }
-.chip-grappling { background: var(--accent-wash); border-color: #d4e0f0; color: var(--accent-deep); }
-.chip-weapons { background: #f2f0e6; border-color: #e2ddc9; color: #6b5d2e; }
-.chip-hybrid { background: #edf3ee; border-color: #d3e2d4; color: #3e6b42; }
+.chip-striking { background: var(--seal-wash); border-color: #d2d2d2; color: var(--seal); }
+.chip-grappling { background: var(--accent-wash); border-color: #dfdfdf; color: var(--accent-deep); }
+.chip-weapons { background: #f0f0f0; border-color: #dddddd; color: #5e5e5e; }
+.chip-hybrid { background: #f1f1f1; border-color: #dedede; color: #616161; }
 
 /* country filter */
 
@@ -671,7 +671,7 @@ img {
 .filter-bar button[aria-pressed="true"] {
   background: var(--ink);
   border-color: var(--ink);
-  color: #fff;
+  color: #ffffff;
 }
 
 /* ============================================================
@@ -716,7 +716,7 @@ table.wiki thead th {
 }
 
 table.wiki tbody tr:hover {
-  background: #fbfcfa;
+  background: #fcfcfc;
 }
 
 table.wiki .jp {
@@ -736,7 +736,7 @@ table.wiki td.num {
   width: 11px;
   height: 11px;
   border-radius: 50%;
-  border: 1px solid rgba(27, 31, 30, 0.25);
+  border: 1px solid rgba(30, 30, 30, 0.25);
   margin-right: 7px;
   vertical-align: baseline;
 }
@@ -747,7 +747,7 @@ table.wiki td.num {
 .rank-dot.r-green  { background: var(--belt-green); }
 .rank-dot.r-blue   { background: var(--belt-blue); }
 .rank-dot.r-red    { background: var(--belt-red); }
-.rank-dot.r-brown  { background: #7a5230; }
+.rank-dot.r-brown  { background: #5b5b5b; }
 .rank-dot.r-black  { background: var(--belt-black); }
 
 /* ============================================================
@@ -940,7 +940,7 @@ table.wiki td.num {
 
 .site-footer {
   background: var(--ink);
-  color: #cfd5d2;
+  color: #d4d4d4;
   margin-top: 40px;
 }
 
@@ -955,14 +955,14 @@ table.wiki td.num {
   font-family: var(--sans);
   font-size: 14px;
   font-weight: 600;
-  color: #fff;
+  color: #ffffff;
   margin: 0 0 14px;
 }
 
 .site-footer p {
   font-size: 14.5px;
   line-height: 1.65;
-  color: #aab2ae;
+  color: #b0b0b0;
 }
 
 .site-footer ul {
@@ -978,11 +978,11 @@ table.wiki td.num {
 }
 
 .site-footer a {
-  color: #cfd5d2;
+  color: #d4d4d4;
 }
 
 .site-footer a:hover {
-  color: #fff;
+  color: #ffffff;
 }
 
 .footer-brand {
@@ -1001,7 +1001,7 @@ table.wiki td.num {
 .footer-brand strong {
   font-family: var(--serif);
   font-size: 19px;
-  color: #fff;
+  color: #ffffff;
 }
 
 .footer-legal {
@@ -1009,7 +1009,7 @@ table.wiki td.num {
   padding: 22px 0;
   font-family: var(--sans);
   font-size: 12.5px;
-  color: #8b948f;
+  color: #929292;
 }
 
 .footer-legal .container {
@@ -1050,7 +1050,7 @@ table.wiki td.num {
   font-family: var(--sans);
   font-size: 15px;
   font-weight: 600;
-  color: #fff;
+  color: #ffffff;
   background: var(--ink);
   border: 0;
   border-radius: var(--radius);
@@ -1081,7 +1081,7 @@ table.wiki td.num {
 
 .result:hover {
   text-decoration: none;
-  background: #fbfcfa;
+  background: #fcfcfc;
 }
 
 .result .r-title {
@@ -1101,7 +1101,7 @@ table.wiki td.num {
 }
 
 .result mark {
-  background: #f5e9b8;
+  background: #e9e9e9;
   color: inherit;
   padding: 0 1px;
 }
